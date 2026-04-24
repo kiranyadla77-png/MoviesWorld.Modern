@@ -1,0 +1,210 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-image: url("../images/BG.avif");
+  background-size: cover; /* makes image cover full screen */
+  background-position: center; /* keeps image centered */
+  background-repeat: no-repeat; /* prevents repeating */
+
+  background-attachment: fixed;
+}
+.profile {
+  width: 50px;
+  height: 30px;
+  border-radius: 50%;
+  border: none;
+  object-fit: fill;
+}
+#figcap {
+  color: white;
+  width: 200px;
+  overflow-wrap: break-word;
+  padding: 0px 0px;
+}
+.log-out {
+  border: none;
+  padding: 3px 25px;
+  margin: 10px 30px;
+  font-family: arial;
+  font-weight: 600;
+  font-size: 16px;
+  background-color: rgb(4, 4, 4);
+  color: white;
+}
+.log-out:hover {
+  cursor: pointer;
+}
+.log-out:active {
+  opacity: 0.1;
+}
+
+figure {
+  display: block;
+  padding: 0px 0px;
+  margin-top: 10px;
+  margin-left: 10px;
+  margin-bottom: 0px;
+  margin-right: 10px;
+  overflow-wrap: break-word;
+}
+
+h1 {
+  color: white;
+  margin-top: 20px;
+  margin-bottom: 0px;
+  display: block;
+}
+#u-name {
+  margin: 0px;
+  width: 200px;
+}
+#phno {
+  margin: 0px;
+  width: 200px;
+}
+#p1 {
+  font-size: 18px;
+  color: white;
+  width: 300px;
+  margin-top: 0px;
+}
+
+.hero-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 20px;
+}
+.input button {
+  border-style: solid;
+  color: white;
+  background-color: rgb(89, 88, 88);
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+.input button:active {
+  opacity: 0.7;
+}
+.input input {
+  margin: 0px;
+  border: none;
+  outline: none;
+  font-size: 18px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-right: 50px;
+  padding-left: 20px;
+  background-color: rgb(4, 5, 41);
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  color: white;
+  width: 250px;
+}
+.input {
+  width: 330px;
+  border-radius: 20px;
+  height: fit-content;
+  padding-right: 10px;
+  padding-bottom: 1px;
+  padding-top: 1px;
+  padding-left: 1px;
+  background-color: rgb(89, 88, 88);
+}
+.top-bar {
+  display: grid;
+  grid-template-columns: 1fr;
+
+  padding-left: 300px;
+}
+
+.container1 {
+  margin-left: 300px;
+}
+
+.sidebar {
+  color: rgb(248, 246, 246);
+  background-color: rgb(16, 15, 15);
+  margin: 100px 20px;
+  border-radius: 10px;
+  position: fixed;
+  transition: box-shadow 0.3s;
+}
+.sidebar:hover {
+  box-shadow: 0px 0px 15px rgba(175, 174, 174, 0.8);
+}
+.home-link {
+  padding: 0px 15px;
+  color: white;
+  text-decoration: none;
+}
+.horror-movies,
+.love-movies,
+.action-movies,
+.comedy-movies,
+.mystrey-movies {
+  color: white;
+  text-decoration: none;
+}
+.horror-movies:hover,
+.love-movies:hover,
+.action-movies:hover,
+.comedy-movies:hover,
+.mystrey-movies:hover,
+.home-link:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.navigation-bar {
+  display: grid;
+  grid-template-columns: 120px 140px 140px 140px 160px 140px;
+  background-color: rgb(47, 41, 41);
+  width: 900px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  padding: 20px 0px;
+  border-radius: 20px;
+}
+
+.bodycenter {
+  width: fit-content;
+  column-gap: 5px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.movie {
+  background-color: rgb(15, 15, 15);
+  margin-left: 5px;
+  margin-right: 0px;
+  margin-top: 10px;
+  border: solid rgb(98, 97, 97);
+  cursor: pointer;
+  text-align: center;
+}
+.movie:hover {
+  box-shadow: 0px 0px 15px rgb(98, 97, 97);
+}
+
+.movielink {
+  text-decoration: none;
+}
+
+.movieTitle {
+  color: rgb(252, 251, 251);
+  width: 290px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-top: 0px;
+  margin: 0px;
+}
+.movieTitle:hover {
+  text-decoration: underline;
+}
+.moviepic1 {
+  width: 290px;
+  height: 350px;
+  margin-left: 0px;
+}

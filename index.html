@@ -1,0 +1,47 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" href="css/LoginStyle.css">
+</head>
+
+<body>
+    <div class="Div">
+
+        <h1><b>Login Form</b></h1>
+
+        <div class="inputBox">
+            <input type="text" id="username" required>
+            <span>Username</span>
+        </div>
+
+        <div class="inputBox">
+            <input type="password" id="password" required>
+            <span>Password</span>
+        </div>
+        <p id="error"></p>
+
+        <div class="ph-no">
+            <input type="text" id="phno" required>
+            <span>mobile number</span>
+            <p id="phno-text">&#9432 please enter valid mobile number</p>
+        </div>
+        
+
+        <button  class="b1" onclick="validName()">Login</button>
+        <p class="forgotpassword">Forgot Password</p><span class="hr-line"> &#65372</span>
+        <p class="sing" onclick="login()"> don't have account ? <span>Register</span></p>
+        <nav class="hr-text">
+            <hr>
+            <span>OR</span>
+        </nav>
+
+        <button class="email-button">Login with Email</button>
+
+    </div>   
+     <script src="js/script.js"></script>
+ 
+</body>
+
+</html>

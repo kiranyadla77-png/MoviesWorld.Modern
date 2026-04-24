@@ -1,0 +1,190 @@
+body {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  background-image: url("../images/login_bg.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.Div {
+  border: solid aqua;
+  margin-right: 200px;
+  transition: box-shadow 0.5s;
+}
+
+.Div:hover {
+  box-shadow: 0px 0px 15px rgb(99, 185, 225);
+}
+
+h1 {
+  text-align: center;
+  font-size: 30px;
+  color: aqua;
+}
+
+.inputBox {
+  position: relative;
+  margin-top: 10px;
+  margin-left: 50px;
+  margin-right: 200px;
+}
+
+.inputBox input {
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 20px;
+  border: solid 2px aqua;
+  color: aqua;
+  outline: none;
+  background-color: rgb(5, 11, 61);
+}
+
+.inputBox span {
+  position: absolute;
+  left: 20px;
+  top: 15px;
+  color: aqua;
+  transition: 0.5s;
+  background: rgb(5, 11, 61);
+  padding: 0 7px;
+}
+
+.inputBox input:focus + span,
+.inputBox input:valid + span {
+  top: -10;
+  left: 10;
+  font-size: 15px;
+}
+.ph-no {
+  position: relative;
+  margin-top: 10px;
+  margin-left: 50px;
+  margin-right: 80px;
+}
+.ph-no input {
+  border-radius: 10px;
+  border: solid 2px aqua;
+  outline: none;
+  font-size: 20px;
+  padding: 15px;
+  color: aqua;
+  background-color: rgb(5, 11, 61);
+}
+.ph-no span {
+  position: absolute;
+  left: 20px;
+  top: 15px;
+  color: aqua;
+  transition: 0.5s;
+  font-size: 16px;
+  padding: 0 7px;
+  background-color: rgb(5, 11, 61);
+}
+.ph-no input:focus + span,
+.ph-no input:valid + span {
+  top: -10;
+  left: 10;
+  font-size: 16px;
+}
+.b1 {
+  margin-top: 20px;
+  margin-left: 150px;
+  font-size: 25px;
+  border-radius: 20px;
+  padding: 5px 80px;
+  color: rgb(141, 245, 245);
+  border: none;
+  background-color: rgb(16, 21, 70);
+  transition:
+    opacity 0.3s,
+    background-color 0.1s,
+    color 0.1s;
+  cursor: pointer;
+  display: block;
+}
+
+.b1:active {
+  opacity: 0;
+}
+.hr-line {
+  color: rgb(88, 207, 234);
+}
+.forgotpassword {
+  margin-left: 120px;
+  color: aqua;
+  margin-top: 30px;
+  display: inline-block;
+}
+.forgotpassword:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+#error {
+  color: red;
+  margin-left: 50px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  font-size: 12px;
+}
+.sing {
+  display: inline-block;
+  font-size: 14px;
+  color: rgb(141, 245, 245);
+}
+.sing span {
+  transition:
+    font-size 0.3s,
+    text-decoratin 0.3s,
+    color 0.3s;
+  cursor: pointer;
+}
+.sing span:hover {
+  text-decoration: underline;
+  font-size: 16px;
+  color: orange;
+}
+
+.hr-text {
+  position: relative;
+  text-align: center;
+  margin: 0px 20px;
+  margin-top: 30px;
+}
+hr {
+  border: none;
+  height: 2px;
+  background-color: rgb(141, 245, 245);
+}
+.hr-text span {
+  position: absolute;
+  top: -10px;
+  padding: 0px 10px;
+  background-color: rgb(5, 11, 61);
+  color: rgb(141, 245, 245);
+}
+.email-button {
+  display: block;
+  background-color: rgb(16, 21, 70);
+  border: none;
+  color: rgb(141, 245, 245);
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 15px;
+  padding: 10px 100px;
+  margin-top: 20px;
+  margin-left: 90px;
+  margin-bottom: 20px;
+}
+.email-button:hover {
+  cursor: pointer;
+}
+.email-button:active {
+  opacity: 0.5;
+}
+#phno-text {
+  color: red;
+  margin: 4px 10px;
+  font-size: 12px;
+}
