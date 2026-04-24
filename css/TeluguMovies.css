@@ -51,10 +51,8 @@ p {
   cursor: pointer;
 }
 
-.home-link,
-.love-movies {
-  color: white;
-  text-decoration: none;
+.home-link {
+  width: 130px;
 }
 
 main {
